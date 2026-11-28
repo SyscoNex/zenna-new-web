@@ -25,7 +25,7 @@ Open [the local site](http://localhost:3000). On macOS and Linux use `npm` in th
 | `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Cloudinary credentials for authenticated uploads by the admin area |
 | `MAILERSEND_API_KEY` | MailerSend API token with permission to send emails |
 | `MAILERSEND_FROM_EMAIL` | Sender address on a verified MailerSend domain |
-| `ENQUIRY_TO_EMAIL` | Trade desk inbox. Defaults to the existing `zennaglobaltrade@gmail.com` address |
+| `ENQUIRY_TO_EMAIL` | Trade desk inbox. Defaults to `info@zennaglobaltrade.com` |
 | `NEXT_PUBLIC_SITE_URL` | Canonical public URL |
 | `LEGACY_IMAGE_BASE_URL` | Optional public base URL for relative image paths retained from the previous storage bucket |
 

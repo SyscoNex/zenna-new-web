@@ -1,7 +1,7 @@
 export const site = {
   name: "Zenna Global Trade",
   company: "Zenna Global Trade (Pvt) Ltd",
-  email: "zennaglobaltrade@gmail.com",
+  email: "info@zennaglobaltrade.com",
   phone: "+94 71 133 3667",
   phoneHref: "tel:+94711333667",
   whatsapp: "https://wa.me/94711333667",
