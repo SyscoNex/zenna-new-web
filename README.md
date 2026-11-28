@@ -70,4 +70,4 @@ The home and services headers use short, silent background loops with an optimiz
 - [Coconut tree close-up by 8 K via Pexels](https://www.pexels.com/video/close-up-of-a-coconut-tree-3725910/)
 - [Shipping port footage by Wildo Ríos Méndez via Pexels](https://www.pexels.com/video/aerial-view-of-a-shipping-port-5091870/)
 
-Both clips are illustrative stock footage edited for the site under the [Pexels Content License](https://www.pexels.com/license/)
+Both clips are illustrative stock footage edited for the site under the [Pexels Content License](https://www.pexels.com/license/).
